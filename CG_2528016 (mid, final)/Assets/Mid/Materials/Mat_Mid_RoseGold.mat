@@ -41,8 +41,8 @@ Material:
     m_Ints: []
     m_Floats:
     - _Cull: 0
-    - _Metallic: 0.4
-    - _Smoothness: 0.6
+    - _Metallic: 0.8
+    - _Smoothness: 0.9
     m_Colors:
     - _BaseColor: {r: 0.9607843, g: 0.78431374, b: 0.8039216, a: 1}
     - _Color: {r: 0.96078426, g: 0.7843137, b: 0.8039216, a: 1}
